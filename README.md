@@ -15,6 +15,7 @@ This repo is one plugin that shares the same `skills/` folder across tools: `plu
 - `docstrings`
 - `eli5` — a visual HTML explanation for a complete beginner
 - `explain-problem-and-fix`
+- `generate-product-doc` — visual docs that explain systems, plan work, and review changes (successor to diffmap).
 - `html-plan` — an interactive HTML plan with decisions and feedback
 - `i-have-adhd`
 - `implement-with-graphite-stack`
@@ -33,6 +34,8 @@ This repo is one plugin that shares the same `skills/` folder across tools: `plu
 Both are adapted from [Anthropic's community plugins](https://github.com/anthropics/claude-plugins-community/tree/06ec7b6a0a82bdc4bec44bd82d4368c42f20d7c1).
 
 `theory-of-mind` is copied unchanged from [vtrivedy/skills](https://github.com/vtrivedy/skills/blob/d28350df658fee3c950bf3b2277a065b24af9fac/skills/theory-of-mind/SKILL.md).
+
+`generate-product-doc` is copied unchanged from [tanishqkancharla/productdoc](https://github.com/tanishqkancharla/productdoc/tree/46697f0c3ac12eb0f1961248b549267b8b82561f/skills/generate-product-doc), formerly diffmap. It loads its instructions from the `product-doc` CLI, so it needs Node.js and `npm i -g product-doc`.
 
 ## Add this as a Cursor plugin
 

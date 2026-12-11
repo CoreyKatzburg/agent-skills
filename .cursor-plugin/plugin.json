@@ -1,7 +1,7 @@
 {
   "name": "agent-skills",
   "displayName": "Agent Skills",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Personal user-level agent skills for reviews, workflows, and desktop SSH.",
   "author": {
     "name": "Corey Katzburg"
